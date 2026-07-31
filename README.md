@@ -75,7 +75,7 @@ Knowledge and capability must live in entirely separate compartments:
 
 ---
 
-## 🗺️ MVP Development Roadmap (8-12 Weeks)
+## 🗺️ MVP Development Roadmap
 
 * **Sprint 1:** Core Async Cognitive Controller, Staged CoT formulation, and L1 Mamba-2 integration.
 * **Sprint 2:** High-Availability GraphRAG indexing layer, WAL/tmpfs data pipelines, and L2 Symbolic schema deployment.
